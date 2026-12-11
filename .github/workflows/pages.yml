@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - codespace-potential-tribble-q7w455qx56jr3xgrq
+      - gh-pages
   workflow_dispatch:
 
 permissions:
