@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/QuizGameProject/static/css/main.1b843655.css",
+    "main.js": "/QuizGameProject/static/js/main.426724ed.js",
+    "static/js/453.3852239a.chunk.js": "/QuizGameProject/static/js/453.3852239a.chunk.js",
+    "index.html": "/QuizGameProject/index.html",
+    "main.1b843655.css.map": "/QuizGameProject/static/css/main.1b843655.css.map",
+    "main.426724ed.js.map": "/QuizGameProject/static/js/main.426724ed.js.map",
+    "453.3852239a.chunk.js.map": "/QuizGameProject/static/js/453.3852239a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1b843655.css",
+    "static/js/main.426724ed.js"
+  ]
+}
